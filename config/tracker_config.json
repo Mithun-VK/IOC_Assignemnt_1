@@ -1,0 +1,27 @@
+{
+    "tracking": {
+        "buffer_size": 64,
+        "min_contour_area": 500,
+        "max_disappeared_frames": 50,
+        "max_association_distance": 50
+    },
+    "morphology": {
+        "kernel_size": [5, 5],
+        "erosion_iterations": 2,
+        "dilation_iterations": 2
+    },
+    "visualization": {
+        "trajectory_thickness_multiplier": 2.5,
+        "bounding_box_color": [0, 255, 0],
+        "centroid_color": [0, 0, 255],
+        "trajectory_color": [0, 0, 255],
+        "text_color": [255, 255, 255],
+        "font_scale": 0.7,
+        "font_thickness": 2
+    },
+    "performance": {
+        "frame_width": 600,
+        "frame_height": 450,
+        "max_fps": 30
+    }
+}

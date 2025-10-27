@@ -1,0 +1,47 @@
+{
+    "blue": {
+        "lower": [100, 50, 50],
+        "upper": [130, 255, 255],
+        "description": "Standard blue objects"
+    },
+    "green": {
+        "lower": [40, 50, 50],
+        "upper": [80, 255, 255],
+        "description": "Green objects and vegetation"
+    },
+    "red": {
+        "lower": [0, 50, 50],
+        "upper": [10, 255, 255],
+        "description": "Red objects (primary range)"
+    },
+    "red_upper": {
+        "lower": [170, 50, 50],
+        "upper": [180, 255, 255],
+        "description": "Red objects (wraparound range)"
+    },
+    "yellow": {
+        "lower": [20, 50, 50],
+        "upper": [30, 255, 255],
+        "description": "Yellow objects"
+    },
+    "orange": {
+        "lower": [10, 50, 50],
+        "upper": [20, 255, 255],
+        "description": "Orange objects"
+    },
+    "purple": {
+        "lower": [130, 50, 50],
+        "upper": [160, 255, 255],
+        "description": "Purple and violet objects"
+    },
+    "cyan": {
+        "lower": [80, 50, 50],
+        "upper": [100, 255, 255],
+        "description": "Cyan and light blue objects"
+    },
+    "pink": {
+        "lower": [160, 50, 50],
+        "upper": [170, 255, 255],
+        "description": "Pink and magenta objects"
+    }
+}
